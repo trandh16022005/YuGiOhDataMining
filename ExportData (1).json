@@ -1,0 +1,1555 @@
+{
+	"items": [
+		{
+			"name": "UserActions",
+			"data": [
+				{
+					"InsightHash": "UPLOADPHOTONUDGE*ES1BTDCCGGXFCWQABDIQM6RN5NGILFFD4NKEORW9HAY=*UF0MZS/WLUUY+VAUZ514K4WZ5VMGL6KNWWKKBLNN3UG=",
+					"FeedItemId": null,
+					"InsightType": "UploadPhotoNudge",
+					"InsightScenario": "User",
+					"UserActions": {
+						"userActions": {
+							"VIEW": [
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2023-10-02T12:53:40.9191283+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-01-15T03:26:53.2916908+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-01-15T03:27:13.8459526+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-01-15T04:06:24.3576132+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-01-15T04:07:15.5651265+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-01-15T04:07:43.7272746+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-12-30T09:33:54.8634946+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2025-12-30T09:33:57.8493865+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								},
+								{
+									"Count": 1,
+									"MostRecentActionTimestamp": "2026-01-23T03:30:29.8598684+00:00",
+									"UserActionType": "View",
+									"CallToActionType": null
+								}
+							]
+						}
+					},
+					"Version": "V1",
+					"ItemClass": "InsightInstanceActions",
+					"SecondaryKey": "VVBMT0FEUEhPVE9OVURHRSpFUzFCVERDQ0dHWEZDV1FBQkRJUU02Uk41TkdJTEZGRDROS0VPUlc5SEFZPSpVRjBNWlMvV0xVVVkrVkFVWjUxNEs0V1o1Vk1HTDZLTldXS0tCTE5OM1VHPQ",
+					"Id": "RgAAAABtJGKg3daYSYxjbxhl17-LBwBdrpkJPzGzTb86Qnaoj89tAAAIYpolAABdrpkJPzGzTb86Qnaoj89tAAAMr935AAAA0",
+					"CreatedDateTime": "2023-10-02T12:53:40.9387501+00:00",
+					"LastModifiedDateTime": "2026-01-23T03:30:29.9084938+00:00",
+					"SystemExpirationDateTime": null
+				}
+			]
+		},
+		{
+			"name": "userActions",
+			"data": []
+		},
+		{
+			"name": "ChatsWith",
+			"data": [
+				{
+					"Id": "OID:4CC037B8-36A1-42FC-AA29-DF6C30843211@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"FirstDateTime": "2024-06-08T01:50:53.588+00:00",
+						"LastDateTime": "2024-06-08T03:47:36.008+00:00",
+						"FrequencyList": "3",
+						"FrequencyTotalCount": 3
+					}
+				}
+			]
+		},
+		{
+			"name": "GetsChatsFrom",
+			"data": [
+				{
+					"Id": "OID:4CC037B8-36A1-42FC-AA29-DF6C30843211@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"FirstDateTime": "2024-06-08T03:46:04.704+00:00",
+						"LastDateTime": "2024-06-08T03:46:04.704+00:00",
+						"FrequencyList": "1",
+						"FrequencyTotalCount": 1
+					}
+				}
+			]
+		},
+		{
+			"name": "ReactsTo",
+			"data": [
+				{
+					"Id": "OID:E20B2965-565B-4DD6-912D-F4514851F8F4@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"FirstDateTime": "2025-02-03T06:43:36.285283+00:00",
+						"LastDateTime": "2025-02-03T06:43:36.285283+00:00",
+						"FrequencyList": "1",
+						"FrequencyTotalCount": 1
+					}
+				},
+				{
+					"Id": "OID:3C8E2EDC-68EB-44B8-8653-A7B0B5CD4CAB@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"FirstDateTime": "2025-02-03T02:20:41.3004191+00:00",
+						"LastDateTime": "2025-02-03T04:25:04.2742295+00:00",
+						"FrequencyList": "3",
+						"FrequencyTotalCount": 3
+					}
+				}
+			]
+		},
+		{
+			"name": "CollaborationIntensity",
+			"data": [
+				{
+					"Id": "OID:BE62BA67-AB6B-4B3E-BAAF-EAED735B8A14@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"TransactionId": 842,
+						"CollaborationIntensityScore": 2.575,
+						"EmailSentIntensity": 0,
+						"EmailViewedIntensity": 2.575,
+						"ChatSentIntensity": 0,
+						"ChatReceivedIntensity": 0,
+						"CallIntensity": 0,
+						"MeetingIntensity": 0,
+						"CollaborationIntensityMaxLifetime": 6.028,
+						"AggregatedTotalTimeCurrentWeek": 0,
+						"AggregatedTotalTimeLast2Weeks": 0,
+						"AggregatedTotalTimeLast4Weeks": 0,
+						"AggregatedTotalTimeLast12Weeks": 107.5,
+						"AggregatedTotalTime": 187.5,
+						"AggregatedTotalTimeEmailSent": 0,
+						"AggregatedTotalTimeEmailViewed": 187.5,
+						"AggregatedTotalTimeChatSent": 0,
+						"AggregatedTotalTimeChatReceived": 0,
+						"AggregatedTotalTimeMeeting": 0,
+						"AggregatedTotalTimeCall": 0,
+						"MaxAggregatedTotalTimeLast1Week": 25,
+						"MaxAggregatedTotalTimeLast2Weeks": 32.5,
+						"MaxAggregatedTotalTimeLast4Weeks": 48.75,
+						"MaxAggregatedTotalTimeLast12Weeks": 107.5,
+						"TotalWeeksWithCollaboration": 8,
+						"RecentWeekWithCollaboration": "2026-01-13T08:42:19.476+00:00",
+						"FirstWeekWithCollaboration": "2023-10-16T05:31:22.112+00:00",
+						"CollaborationIntensityMaxLifetimeDate": "2026-01-13T08:42:19.476+00:00",
+						"MaxAggregatedTotalTimeLast1WeekDate": "2025-01-13T00:00:00+00:00",
+						"LastUpdatedWeek": "2026-03-16T00:00:00+00:00",
+						"IsTwoWayInteraction": false,
+						"Buckets": [
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							4575,
+							0,
+							1875
+						]
+					}
+				},
+				{
+					"Id": "OID:A83EBE84-7AAC-408C-A3A5-740076E2170D@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"TransactionId": 841,
+						"CollaborationIntensityScore": 0.079,
+						"EmailSentIntensity": 0,
+						"EmailViewedIntensity": 0.079,
+						"ChatSentIntensity": 0,
+						"ChatReceivedIntensity": 0,
+						"CallIntensity": 0,
+						"MeetingIntensity": 0,
+						"CollaborationIntensityMaxLifetime": 0.749,
+						"AggregatedTotalTimeCurrentWeek": 0,
+						"AggregatedTotalTimeLast2Weeks": 0,
+						"AggregatedTotalTimeLast4Weeks": 0,
+						"AggregatedTotalTimeLast12Weeks": 3.75,
+						"AggregatedTotalTime": 3.75,
+						"AggregatedTotalTimeEmailSent": 0,
+						"AggregatedTotalTimeEmailViewed": 3.75,
+						"AggregatedTotalTimeChatSent": 0,
+						"AggregatedTotalTimeChatReceived": 0,
+						"AggregatedTotalTimeMeeting": 0,
+						"AggregatedTotalTimeCall": 0,
+						"MaxAggregatedTotalTimeLast1Week": 3.75,
+						"MaxAggregatedTotalTimeLast2Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast4Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast12Weeks": 3.75,
+						"TotalWeeksWithCollaboration": 1,
+						"RecentWeekWithCollaboration": "2025-12-30T04:20:34.083+00:00",
+						"FirstWeekWithCollaboration": "2025-12-30T04:19:54.592+00:00",
+						"CollaborationIntensityMaxLifetimeDate": "2025-12-30T04:20:34.083+00:00",
+						"MaxAggregatedTotalTimeLast1WeekDate": "2025-12-29T00:00:00+00:00",
+						"LastUpdatedWeek": "2026-03-09T00:00:00+00:00",
+						"IsTwoWayInteraction": false,
+						"Buckets": [
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							225,
+							0
+						]
+					}
+				},
+				{
+					"Id": "OID:7E31ADC4-5957-414A-961B-B0E9BE798202@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"TransactionId": 840,
+						"CollaborationIntensityScore": 0.079,
+						"EmailSentIntensity": 0,
+						"EmailViewedIntensity": 0.079,
+						"ChatSentIntensity": 0,
+						"ChatReceivedIntensity": 0,
+						"CallIntensity": 0,
+						"MeetingIntensity": 0,
+						"CollaborationIntensityMaxLifetime": 0.749,
+						"AggregatedTotalTimeCurrentWeek": 0,
+						"AggregatedTotalTimeLast2Weeks": 0,
+						"AggregatedTotalTimeLast4Weeks": 0,
+						"AggregatedTotalTimeLast12Weeks": 3.75,
+						"AggregatedTotalTime": 3.75,
+						"AggregatedTotalTimeEmailSent": 0,
+						"AggregatedTotalTimeEmailViewed": 3.75,
+						"AggregatedTotalTimeChatSent": 0,
+						"AggregatedTotalTimeChatReceived": 0,
+						"AggregatedTotalTimeMeeting": 0,
+						"AggregatedTotalTimeCall": 0,
+						"MaxAggregatedTotalTimeLast1Week": 3.75,
+						"MaxAggregatedTotalTimeLast2Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast4Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast12Weeks": 3.75,
+						"TotalWeeksWithCollaboration": 1,
+						"RecentWeekWithCollaboration": "2025-12-30T04:21:18.102+00:00",
+						"FirstWeekWithCollaboration": "2025-12-30T04:20:30.713+00:00",
+						"CollaborationIntensityMaxLifetimeDate": "2025-12-30T04:21:18.102+00:00",
+						"MaxAggregatedTotalTimeLast1WeekDate": "2025-12-29T00:00:00+00:00",
+						"LastUpdatedWeek": "2026-03-09T00:00:00+00:00",
+						"IsTwoWayInteraction": false,
+						"Buckets": [
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							225,
+							0
+						]
+					}
+				},
+				{
+					"Id": "OID:4CC037B8-36A1-42FC-AA29-DF6C30843211@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"TransactionId": 356,
+						"CollaborationIntensityScore": 0,
+						"EmailSentIntensity": 0,
+						"EmailViewedIntensity": 0,
+						"ChatSentIntensity": 0,
+						"ChatReceivedIntensity": 0,
+						"CallIntensity": 0,
+						"MeetingIntensity": 0,
+						"CollaborationIntensityMaxLifetime": 0.749,
+						"AggregatedTotalTimeCurrentWeek": 0,
+						"AggregatedTotalTimeLast2Weeks": 0,
+						"AggregatedTotalTimeLast4Weeks": 0,
+						"AggregatedTotalTimeLast12Weeks": 0,
+						"AggregatedTotalTime": 3.75,
+						"AggregatedTotalTimeEmailSent": 0,
+						"AggregatedTotalTimeEmailViewed": 0,
+						"AggregatedTotalTimeChatSent": 3,
+						"AggregatedTotalTimeChatReceived": 0.75,
+						"AggregatedTotalTimeMeeting": 0,
+						"AggregatedTotalTimeCall": 0,
+						"MaxAggregatedTotalTimeLast1Week": 3.75,
+						"MaxAggregatedTotalTimeLast2Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast4Weeks": 3.75,
+						"MaxAggregatedTotalTimeLast12Weeks": 3.75,
+						"TotalWeeksWithCollaboration": 1,
+						"RecentWeekWithCollaboration": "2024-06-08T03:47:36.008+00:00",
+						"FirstWeekWithCollaboration": "2024-06-08T01:50:53.588+00:00",
+						"CollaborationIntensityMaxLifetimeDate": "2024-06-08T03:47:36.008+00:00",
+						"MaxAggregatedTotalTimeLast1WeekDate": "2024-06-03T00:00:00+00:00",
+						"LastUpdatedWeek": "2024-10-07T00:00:00+00:00",
+						"IsTwoWayInteraction": true,
+						"Buckets": [
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0
+						]
+					}
+				},
+				{
+					"Id": "OID:A7D3C380-C3B4-45A9-AE06-EBA186467699@42350984-D0F6-4A38-978A-AA84E495E429",
+					"Properties": {
+						"TransactionId": 786,
+						"CollaborationIntensityScore": 0,
+						"EmailSentIntensity": 0,
+						"EmailViewedIntensity": 0,
+						"ChatSentIntensity": 0,
+						"ChatReceivedIntensity": 0,
+						"CallIntensity": 0,
+						"MeetingIntensity": 0,
+						"CollaborationIntensityMaxLifetime": 3.772,
+						"AggregatedTotalTimeCurrentWeek": 0,
+						"AggregatedTotalTimeLast2Weeks": 0,
+						"AggregatedTotalTimeLast4Weeks": 0,
+						"AggregatedTotalTimeLast12Weeks": 0,
+						"AggregatedTotalTime": 127.25,
+						"AggregatedTotalTimeEmailSent": 0,
+						"AggregatedTotalTimeEmailViewed": 102.5,
+						"AggregatedTotalTimeChatSent": 0,
+						"AggregatedTotalTimeChatReceived": 24.75,
+						"AggregatedTotalTimeMeeting": 0,
+						"AggregatedTotalTimeCall": 0,
+						"MaxAggregatedTotalTimeLast1Week": 6.25,
+						"MaxAggregatedTotalTimeLast2Weeks": 15,
+						"MaxAggregatedTotalTimeLast4Weeks": 32.5,
+						"MaxAggregatedTotalTimeLast12Weeks": 100,
+						"TotalWeeksWithCollaboration": 4,
+						"RecentWeekWithCollaboration": "2025-09-13T08:26:24.579+00:00",
+						"FirstWeekWithCollaboration": "2025-02-26T04:50:19.325+00:00",
+						"CollaborationIntensityMaxLifetimeDate": "2025-05-24T00:58:37.337+00:00",
+						"MaxAggregatedTotalTimeLast1WeekDate": "2025-05-19T00:00:00+00:00",
+						"LastUpdatedWeek": "2026-01-12T00:00:00+00:00",
+						"IsTwoWayInteraction": false,
+						"Buckets": [
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0,
+							0
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "collaborationNetworks",
+			"data": {
+				"Value": []
+			}
+		},
+		{
+			"name": "UserProfileInfo",
+			"data": {
+				"@odata.context": "https://substrate.office.com/profileb2/v2.0/users/628d584b-6200-4d60-8dbc-d5e7338c4a87@42350984-d0f6-4a38-978a-aa84e495e429/$metadata#profile(accounts(),addresses(),anniversaries(),directoryExtensionAttributes(),educationalActivities(),names(),emails(),notes(),interests(),languages(),phones(),positions(),projects(),responsibilities(),skills(),topics(),webAccounts(),websites(),awards(),publications(),patents(),certifications(),extensions(),photos(),profileVideoMetadata(),summary(),directories())",
+				"profileId": "profileId",
+				"lastModifiedDateTime": "2025-12-08T11:24:57.9968037Z",
+				"activities": [],
+				"accounts": [
+					{
+						"ageGroup": "",
+						"countryCode": "",
+						"userPrincipalName": "102230187@sv1.dut.udn.vn",
+						"externalDirectoryObjectId": "628d584b-6200-4d60-8dbc-d5e7338c4a87",
+						"alias": "102230187",
+						"exchangeAccountType": "UserMailbox",
+						"exchangeAccountTypeDetails": "UserMailbox",
+						"cid": null,
+						"puid": 1153801126534302500,
+						"userType": "Member",
+						"accountEnabled": true,
+						"isSipEnabled": true,
+						"profileMemberType": null,
+						"userPersona": "InternalMember",
+						"searchableByProfile": null,
+						"isTeamsForLifeUser": null,
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082586Z",
+						"lastModifiedDateTime": "2025-06-04T10:18:50.6518468Z",
+						"id": "2f611ccd-36c8-455f-89d4-6c707ed32923",
+						"isSearchable": false,
+						"preferredLanguageTag": {
+							"locale": null,
+							"displayName": null
+						},
+						"originTenantInfo": null,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "MsGraph",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD",
+								"MsGraph"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d",
+								"isDefaultSource": true
+							},
+							{
+								"id": "0024a795-114d-4031-95c7-5fb543e00e80",
+								"properties": [
+									"isSipEnabled"
+								]
+							}
+						]
+					},
+					{
+						"ageGroup": "",
+						"countryCode": "",
+						"userPrincipalName": "",
+						"externalDirectoryObjectId": "",
+						"alias": "",
+						"exchangeAccountType": "UserMailbox",
+						"exchangeAccountTypeDetails": "UserMailbox",
+						"cid": null,
+						"puid": null,
+						"userType": null,
+						"accountEnabled": null,
+						"isSipEnabled": true,
+						"profileMemberType": null,
+						"userPersona": null,
+						"searchableByProfile": null,
+						"isTeamsForLifeUser": null,
+						"allowedAudiences": "federatedOrganizations",
+						"createdDateTime": "2023-09-12T20:02:05.8082588Z",
+						"lastModifiedDateTime": "2025-06-04T10:18:50.6518468Z",
+						"id": "b0a0c92f-93df-4d05-b578-062bc55cff17",
+						"isSearchable": false,
+						"preferredLanguageTag": {
+							"locale": null,
+							"displayName": null
+						},
+						"originTenantInfo": null,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "MsGraph",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD",
+								"MsGraph"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d",
+								"isDefaultSource": true
+							},
+							{
+								"id": "0024a795-114d-4031-95c7-5fb543e00e80",
+								"properties": [
+									"isSipEnabled"
+								]
+							}
+						]
+					}
+				],
+				"addresses": [],
+				"anniversaries": [],
+				"directoryExtensionAttributes": [
+					{
+						"displayName": "CustomAttribute1",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082651Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082652Z",
+						"id": "d29040d9-9dcc-4406-99b2-c13e3646f05c",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute2",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082652Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082653Z",
+						"id": "b1f829eb-3995-4617-ad93-84baa06758b5",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute3",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082653Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082654Z",
+						"id": "f88e168f-5d11-4399-a61e-bb265b7dd38d",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute4",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082654Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082655Z",
+						"id": "7a6028b2-8ebb-4d83-b628-efeec38e4c15",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute5",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082655Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082656Z",
+						"id": "eb8e21f0-be43-4ab0-93d5-b788e5ad109e",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute6",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082656Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082657Z",
+						"id": "5761b96e-d1c6-4ad9-a514-b44e4231098c",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute7",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082657Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082658Z",
+						"id": "3ecba466-42b8-492f-b5bc-5b6c29cffe07",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute8",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082658Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082659Z",
+						"id": "c742ecd8-46cc-4677-8406-6e6982548ac1",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute9",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082659Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.808266Z",
+						"id": "94bdec20-876f-4824-985b-baa7939851ab",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute10",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.808266Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082661Z",
+						"id": "b897e4ae-2dbf-4971-8350-835c5ab0a12c",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute11",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082661Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082662Z",
+						"id": "7f77a1a4-5647-42b6-9437-1a4238d23fe7",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute12",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082662Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082663Z",
+						"id": "6d4f76b1-1026-493e-bf7c-b9bd4b20b1a0",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute13",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082663Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082664Z",
+						"id": "c684176a-6592-455f-9d07-70e0f4439dbc",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute14",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082664Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082664Z",
+						"id": "48cc6b18-6bcb-4280-b03f-9d17410bb69a",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"displayName": "CustomAttribute15",
+						"value": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082665Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082665Z",
+						"id": "b004333e-e635-4e4c-b497-65af0b437587",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				],
+				"educationalActivities": [],
+				"names": [
+					{
+						"displayName": "Trần Duy Hòa",
+						"first": "Hòa",
+						"initials": "",
+						"last": "Trần Duy",
+						"languageTag": null,
+						"maiden": null,
+						"middle": null,
+						"nickname": null,
+						"suffix": null,
+						"title": null,
+						"allowedAudiences": "organization, federatedOrganizations",
+						"createdDateTime": "2023-09-12T20:02:05.8082616Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082619Z",
+						"id": "AadSource",
+						"isSearchable": false,
+						"pronunciation": null,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				],
+				"emails": [
+					{
+						"address": "102230187@sv1.dut.udn.vn",
+						"displayName": null,
+						"type": "main",
+						"allowedAudiences": "organization, federatedOrganizations",
+						"createdDateTime": "2023-09-12T20:02:05.808262Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.808262Z",
+						"id": "9ffb5f27-f5fc-463e-8f38-d5237851837d",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"address": "102230187@dutudn.onmicrosoft.com",
+						"displayName": null,
+						"type": "work",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082634Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082635Z",
+						"id": "e2c0982b-2254-4f47-8922-ea173068ccbd",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				],
+				"notes": [],
+				"interests": [],
+				"languages": [
+					{
+						"displayName": "English (United States)",
+						"tag": "en-US",
+						"spoken": null,
+						"written": null,
+						"reading": null,
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-10-02T14:36:05.4588721Z",
+						"lastModifiedDateTime": "2023-10-02T14:36:05.4588721Z",
+						"id": "e838b4db-1311-4c7c-ba77-e7cff8a2c929",
+						"isSearchable": false,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				],
+				"phones": [],
+				"positions": [
+					{
+						"categories": [],
+						"isCurrent": true,
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082641Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.808265Z",
+						"id": "c9608244-4a6e-4233-98b1-57e1f50ba9c2",
+						"isSearchable": false,
+						"detail": {
+							"description": null,
+							"endMonthYear": "0001-01-01T00:00:00Z",
+							"jobTitle": "",
+							"role": null,
+							"startMonthYear": "0001-01-01T00:00:00Z",
+							"summary": null,
+							"level": "",
+							"layer": null,
+							"secondaryJobTitle": null,
+							"secondaryRole": null,
+							"employeeId": null,
+							"employeeType": null,
+							"company": {
+								"displayName": "",
+								"pronunciation": null,
+								"department": "23T_DT1",
+								"companyCode": null,
+								"officeLocation": "",
+								"webUrl": null,
+								"secondaryDepartment": null,
+								"costCenter": null,
+								"division": null,
+								"address": {
+									"type": "business",
+									"postOfficeBox": null,
+									"street": "",
+									"city": "",
+									"state": "",
+									"countryOrRegion": "VN",
+									"postalCode": "12345"
+								}
+							}
+						},
+						"manager": null,
+						"colleagues": [],
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				],
+				"projects": [],
+				"responsibilities": [],
+				"skills": [],
+				"topics": [],
+				"webAccounts": [
+					{
+						"userId": "SIP:102230187@sv1.dut.udn.vn",
+						"description": "Address used for interacting with a user through instant messaging services",
+						"statusMessage": null,
+						"webUrl": null,
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-12T20:02:05.8082632Z",
+						"lastModifiedDateTime": "2023-09-12T20:02:05.8082632Z",
+						"id": "eee5caab-1472-4621-967a-d12bf1c64f7b",
+						"isSearchable": false,
+						"service": {
+							"name": "Microsoft Teams for Business",
+							"webUrl": "graph.microsoft.com/teams"
+						},
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					},
+					{
+						"userId": "",
+						"description": null,
+						"statusMessage": null,
+						"webUrl": "https://dutudn-my.sharepoint.com/personal/102230187_sv1_dut_udn_vn",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2023-09-30T14:18:46.4801654Z",
+						"lastModifiedDateTime": "2023-09-30T14:18:46.4801654Z",
+						"id": "231b0216-741e-4a34-84e2-235e406d767a",
+						"isSearchable": false,
+						"service": {
+							"name": "",
+							"webUrl": ""
+						},
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "UPA",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "UPA",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"UPA"
+							]
+						},
+						"sources": [
+							{
+								"id": "6cdc4422-8c05-40c5-902e-8ade707725ab"
+							}
+						]
+					},
+					{
+						"userId": "urn:li:person:DgH53g6TAPxKkBOwtC10jdNLM9e4EcfGGjyEsYxFL5M",
+						"description": null,
+						"statusMessage": null,
+						"webUrl": null,
+						"allowedAudiences": "organization",
+						"createdDateTime": "2025-10-01T02:59:02.303772Z",
+						"lastModifiedDateTime": "2025-10-01T02:59:02.303772Z",
+						"id": "5967384e-1a86-40a0-b551-3b8b1e7c373e",
+						"isSearchable": false,
+						"service": null,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": null,
+								"id": "ebb3fa00-e713-4f96-9498-6cc9c578d5b7"
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": null,
+							"device": null
+						},
+						"source": {
+							"type": [
+								"User"
+							]
+						},
+						"sources": [
+							{
+								"id": "46a57efc-33f8-4eec-a512-b90039ad6187"
+							}
+						]
+					}
+				],
+				"websites": [],
+				"awards": [],
+				"publications": [],
+				"patents": [],
+				"certifications": [],
+				"extensions": [],
+				"photos": [],
+				"profileVideoMetadata": {
+					"profileVideoUrl": null,
+					"allowedAudiences": "organization",
+					"createdDateTime": "2023-09-12T20:02:05.0742995Z",
+					"lastModifiedDateTime": "2023-09-12T20:02:05.0742995Z",
+					"id": "f1b9125d-d476-4089-a3d0-af2567a35846",
+					"isSearchable": false,
+					"createdBy": {
+						"user": null,
+						"application": null,
+						"device": null
+					},
+					"inference": null,
+					"lastModifiedBy": {
+						"user": null,
+						"application": null,
+						"device": null
+					},
+					"source": {
+						"type": [
+							"User"
+						]
+					},
+					"sources": [
+						{
+							"id": "46a57efc-33f8-4eec-a512-b90039ad6187"
+						}
+					]
+				},
+				"summary": null,
+				"directories": [
+					{
+						"hiddenFromAddressListsEnabled": false,
+						"legacyExchangeDN": "/o=ExchangeLabs/ou=Exchange Administrative Group (FYDIBOHF23SPDLT)/cn=Recipients/cn=41003b501ceb4cfeb9863415375a17ec-628d584b-62",
+						"adObjectId": "828cf0fd-7bbe-4fec-83fc-7ed8d5219e76",
+						"resourceProvisioningOptions": [],
+						"altSecurityIdentities": [
+							"KERBEROS:10032002F085CAF1@live.com",
+							"MS-WLID:10032002F085CAF1"
+						],
+						"informationBarrierSegments": [],
+						"userIdentityParent": "",
+						"isAgenticUser": false,
+						"agentIdentityBlueprintId": "",
+						"allowedAudiences": "organization",
+						"createdDateTime": "2024-07-29T23:51:15.811552Z",
+						"lastModifiedDateTime": "2025-12-08T11:24:47.5130723Z",
+						"id": "45439203-9b63-4cf5-a73d-6ed6c2f008de",
+						"isSearchable": false,
+						"ibDetails": null,
+						"createdBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"inference": null,
+						"lastModifiedBy": {
+							"user": null,
+							"application": {
+								"displayName": "AAD",
+								"id": null
+							},
+							"device": null
+						},
+						"source": {
+							"type": [
+								"AAD"
+							]
+						},
+						"sources": [
+							{
+								"id": "4ce763dd-9214-4eff-af7c-da491cc3782d"
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"name": "PeopleHighlights",
+			"data": []
+		},
+		{
+			"name": "CommunicationMemory",
+			"data": {}
+		},
+		{
+			"name": "Pronouns",
+			"data": []
+		},
+		{
+			"name": "PeopleAgentFavoritePeople",
+			"data": [
+				"628d584b-6200-4d60-8dbc-d5e7338c4a87"
+			]
+		},
+		{
+			"name": "ConnectorsData",
+			"data": []
+		}
+	]
+}
